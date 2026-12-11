@@ -10,7 +10,7 @@ environment:
 resolution: workspace
 
 dependencies:
-  conventional_commit: ^0.6.1+1
+  conventional_commit: ^1.0.0
   version: ^3.0.2
 
 dev_dependencies:
